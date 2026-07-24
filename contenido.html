@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contenido - APELLIDO1 APELLIDO2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-box">
+      <img src="logo-unein.png" alt="Logo de la institución">
+      <h1>Contenido del tema</h1>
+    </div>
+
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#investigacion">Investigación</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#fuentes-contenido">Fuentes</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>ESCRIBE AQUÍ TU TEMA SELECCIONADO</h2>
+      <p>
+        En esta segunda página se amplía la información del tema seleccionado mediante
+        investigación, respuestas y una interacción básica con JavaScript.
+      </p>
+      <button onclick="volverInicio()">Volver a la página principal</button>
+    </section>
+
+    <section id="investigacion">
+      <h2>Investigación del tema</h2>
+      <p>
+        Escribe aquí un resumen investigado sobre tu tema. Debe estar redactado con tus
+        propias palabras y apoyado en fuentes confiables.
+      </p>
+
+      <div class="science-image">
+        <h3>Imagen del tema</h3>
+        <img src="proceso.png" class="image-20" alt="Imagen relacionada con el tema seleccionado">
+        <p><strong>Punto adicional:</strong> esta imagen está centrada y configurada al 20% del ancho.</p>
+      </div>
+    </section>
+
+    <section id="preguntas">
+      <h2>Preguntas generales del contenido</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pregunta 1</h3>
+          <p><strong>¿Qué es el tema seleccionado y cuáles son sus características principales?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta1')">Mostrar respuesta</button>
+          <div id="respuesta1" class="answer">
+            Escribe aquí la respuesta investigada. Debe explicar la definición del tema y sus características principales.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 2</h3>
+          <p><strong>¿Por qué es importante y en qué situaciones se aplica?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta2')">Mostrar respuesta</button>
+          <div id="respuesta2" class="answer">
+            Escribe aquí la respuesta investigada. Debe explicar la importancia del tema y ejemplos de uso en la vida real.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Pregunta 3</h3>
+          <p><strong>¿Cómo se relaciona este tema con la Física y la Química?</strong></p>
+          <button onclick="mostrarRespuesta('respuesta3')">Mostrar respuesta</button>
+          <div id="respuesta3" class="answer">
+            Escribe aquí la respuesta investigada. Debe conectar el tema con al menos una idea de Física y una idea de Química.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fuentes-contenido">
+      <h2>Fuentes consultadas para contenido.html</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Tema consultado</th>
+            <th>Autor o institución</th>
+            <th>Fecha</th>
+            <th>Enlace</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fuente 1 relacionada con mi tema</td>
+            <td>Autor o institución</td>
+            <td>Año o s.f.</td>
+            <td><a href="#" target="_blank">Ver fuente</a></td>
+          </tr>
+          <tr>
+            <td>Fuente 2 relacionada con mi tema</td>
+            <td>Autor o institución</td>
+            <td>Año o s.f.</td>
+            <td><a href="#" target="_blank">Ver fuente</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proyecto Interdisciplinario de Programación, Física y Química | Página de contenido</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
